@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Learn Android App Development </string>
+    <string name="appname">Learn Android App Development </string>
+    <string name="apptagline">Android Notes in PDF · 50 chapters</string>
+
+    <!--    <string name="section_n1">1. Android Fundamentals</string>-->
+    <!--    <string name="section_n2">2. Activity and App Structure</string>-->
+    <!--    <string name="section_n3">3. Layouts and UI Design</string>-->
+    <!--    <string name="section_n4">4.Text and Input Components</string>-->
+    <!--    <string name="section_n5">5. Lists and RecyclerView</string>-->
+    <!--    <string name="section_n6">6. Navigation Components</string>-->
+    <!--    <string name="section_n7">7. Media and Web Components</string>-->
+    <!--    <string name="section_n8">8. Advanced UI Components</string>-->
+    <!--    <string name="section_n9">9. Data and Storage</string>-->
+    <!--    <string name="section_n10">10. Architecture and Best Practices</string>-->
+
+    <string name="section_n1">1. Android Basics</string>
+    <string name="section_n2">2. Activities and Navigation</string>
+    <string name="section_n3">3. Layouts and UI</string>
+    <string name="section_n4">4. RecyclerView and Lists</string>
+    <string name="section_n5">5. Text and Input</string>
+    <string name="section_n6">6. Navigation UI</string>
+    <string name="section_n7">7. Media and Web</string>
+    <string name="section_n8">8. Advanced UI</string>
+    <string name="section_n9">9. Data and Storage</string>
+    <string name="section_n10">10. Architecture and Patterns</string>
+
+
+
+    <!-- ── FIXED: developer signature (do not change) ── -->
+    <string name="about_title">About</string>
+    <string name="about_label_app">About This App</string>
+    <string name="about_label_developer">Developer</string>
+    <string name="stat_label_rating">Rating</string>
+    <string name="stat_label_downloads">Downloads</string>
+    <string name="stat_label_price">Price</string>
+
+    <string name="dev_name">Dr. Zeeshan Bhatti</string>
+    <string name="dev_subtitle">Educator &amp; Android Developer </string>
+    <string name="dev_website">https://codewithdrzeeshanbhatti.com/</string>
+    <string name="dev_playstore_label">Dr. Zeeshan Bhatti\'s Apps</string>
+    <string name="dev_playstore_url">https://play.google.com/store/apps/dev?id=5804128953105209376</string>
+    <string name="dev_youtube">@CodeWithZeeshanBhatti</string>
+    <string name="dev_youtube_url">https://www.youtube.com/@CodeWithZeeshanBhatti</string>
+
+    <string name="link_label_website">Website</string>
+    <string name="link_label_playstore">More Apps on Play Store</string>
+    <string name="link_label_youtube">YouTube Channel</string>
+
+    <string name="about_footer">© 2026 · All rights reserved</string>
+</resources>

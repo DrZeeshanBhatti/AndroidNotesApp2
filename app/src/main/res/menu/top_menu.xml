@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_home"
+        android:icon="@drawable/icon_home"
+        android:title="Home"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_search"
+        android:icon="@drawable/icon_search"
+        android:title="Search"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_profile"
+        android:icon="@drawable/icon_chapters"
+        android:title="All Chapters"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_settings"
+        android:icon="@drawable/icon_about"
+        android:title="About"
+        app:showAsAction="never"/>
+
+</menu>
